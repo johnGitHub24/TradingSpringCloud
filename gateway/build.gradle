@@ -28,3 +28,12 @@ tasks.named('bootRun') {
             '-Dsun.stderr.encoding=UTF-8'
     ]
 }
+
+// EOS mechanism 5
+tasks.named('processResources') {
+    from("${rootProject.projectDir}/docs/manual") {
+        include '*.html', '*.md', 'shots/*.png'
+        exclude 'shots/_fail-*.png'
+        into 'static/manual'
+    }
+}

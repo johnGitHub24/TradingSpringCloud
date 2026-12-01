@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TradingSpringCloud — 名詞小辭典</title>
+  <style>
+    :root { --bg:#0f1419; --card:#1a2332; --line:#2d3a4f; --text:#e6edf3; --muted:#8b9cb3; --accent:#3d9cf0; }
+    *{box-sizing:border-box} body{margin:0;font-family:"Segoe UI","Noto Sans TC",sans-serif;background:var(--bg);color:var(--text);line-height:1.65;min-height:100vh}
+    .wrap{max-width:860px;margin:0 auto;padding:1.75rem 1.25rem 3rem} h1{margin:0 0 .35rem;font-size:1.45rem}
+    .sub{color:var(--muted);margin:0 0 1rem} .links a{color:#58a6ff;margin-right:1rem}
+    table{width:100%;border-collapse:collapse} th,td{border:1px solid var(--line);padding:.55rem .65rem;vertical-align:top}
+    th{width:28%;background:#122033;color:var(--accent);text-align:left} td{background:var(--card)}
+    code{background:#0b121c;border:1px solid var(--line);border-radius:.25rem;padding:0 .35rem}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>TradingSpringCloud — 名詞小辭典</h1>
+  <p class="sub">本倉白話表。權威：<code>docs/名詞小辭典.md</code>。首頁教學／Demo 連結列<strong>最前</strong>。</p>
+  <p class="links"><a href="/">← 回首頁</a></p>
+  <table>
+    <thead><tr><th>名詞</th><th>全名／白話</th></tr></thead>
+    <tbody>
+      <tr><th>Gateway</th><td>API 閘道：統一入口轉發下游。</td></tr>
+      <tr><th>Feign</th><td>宣告式 HTTP 客戶端，服務間呼叫。</td></tr>
+      <tr><th>聚合</th><td>一個 API 合併多服務回應。</td></tr>
+      <tr><th>固定 URL</th><td>本倉不用 Eureka；Feign／Gateway 寫死位址教學。</td></tr>
+    </tbody>
+  </table>
+</div>
+</body>
+</html>
